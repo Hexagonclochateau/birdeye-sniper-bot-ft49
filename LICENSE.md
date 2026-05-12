@@ -1,4 +1,4 @@
-# 
+# Enhance your trading with ultimate Automation for birdeye sniper bot | new-token-detection & take-profit, the #1 birdeye sniper bot. Includes new-token-detection and take-profit
 
 
 
